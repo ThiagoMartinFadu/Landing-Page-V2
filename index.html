@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre la Wacaco Minipresso GR, la cafetera espresso portátil definitiva. Prepara espresso con crema perfecta donde quieras, sin electricidad.">
+    <title>Wacaco Minipresso GR | Tu Espresso Portátil de Aventura</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                <img src="logo.png" alt="Wacaco Logo" class="logo-img">
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#caracteristicas">Características</a></li>
+                    <li><a href="#preparacion">Cómo Funciona</a></li>
+                    <li><a href="#aventura">Aventura</a></li>
+                    <li><a href="#especificaciones">Especificaciones</a></li>
+                    <li><a href="#preguntas">Preguntas</a></li>
+                </ul>
+            </nav>
+            <a href="#caracteristicas" class="cta-btn" id="nav-cta">Explorar</a>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 1: HERO (IMAGEN COMPLETA DE FONDO) -->
+    <section class="hero" id="inicio">
+        <div class="container hero-centered-content">
+            <h1 class="hero-title">Wacaco <span>Minipresso GR</span></h1>
+            <span class="badge">el autentico espresso</span>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: CARACTERÍSTICAS -->
+    <section class="section-padding" id="caracteristicas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Diseño e Ingeniería</span>
+                <h2 class="section-title">Compacta, Ligera y <span>Potente</span></h2>
+                <p class="section-desc">Diseñada ergonómicamente para ser transportada con facilidad y brindarte la máxima potencia en la palma de tu mano.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="package"></i>
+                    </div>
+                    <h3>Portabilidad Extrema</h3>
+                    <p>Con solo 17.5 cm de largo y un peso de 360 gramos, cabe perfectamente en tu mochila, guantera o maleta de viaje.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3>Pistón Semi-Automático</h3>
+                    <p>Genera hasta 8 bares de presión de forma manual gracias a su pistón patentado. Sin cartuchos de N2O, baterías ni cables.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="coffee"></i>
+                    </div>
+                    <h3>Café Molido Premium</h3>
+                    <p>Compatible con cualquier tipo de grano de café molido. Experimenta con diferentes tostados y moliendas a tu gusto.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="droplet"></i>
+                    </div>
+                    <h3>Limpieza en Segundos</h3>
+                    <p>Diseño modular intuitivo. Cada componente se desmonta rápidamente para una limpieza rápida con agua caliente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVO MÓDULO: CARRUSEL DE IMÁGENES PREMIUM -->
+    <section class="section-padding carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Galería Visual</span>
+                <h2 class="section-title">Minipresso en <span>Acción</span></h2>
+                <p class="section-desc">Explora capturas de la cafetera portátil en entornos reales, desde altas cumbres hasta tus paradas técnicas en el camino.</p>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="carousel-track-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="gallery_outdoor.png" alt="Minipresso GR en acampada al aire libre">
+                            <div class="slide-caption">Esencia Outdoor</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery_office.png" alt="Minipresso GR sobre un escritorio de hotel de especialidad">
+                            <div class="slide-caption">Nómada de Ciudad</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="gallery_crema.png" alt="Espresso vertiéndose caliente con abundante crema dorada">
+                            <div class="slide-caption">Crema Dorada de Café</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Controles del carrusel -->
+                <div class="carousel-controls">
+                    <button class="carousel-control-btn prev-btn" aria-label="Anterior">
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+                    <button class="carousel-control-btn next-btn" aria-label="Siguiente">
+                        <i data-lucide="chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Indicadores de posición (Dots) -->
+                <div class="carousel-dots">
+                    <span class="carousel-dot active" data-index="0"></span>
+                    <span class="carousel-dot" data-index="1"></span>
+                    <span class="carousel-dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: SIMULADOR DE PREPARACIÓN INTERACTIVO -->
+    <section class="section-padding simulator-section" id="preparacion">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Paso a Paso</span>
+                <h2 class="section-title">El Arte de la <span>Extracción Manual</span></h2>
+                <p class="section-desc">Interactúa con el simulador a continuación para aprender el ritual de preparación de un espresso perfecto en medio de la naturaleza.</p>
+            </div>
+            <div class="simulator-container">
+                <div class="simulator-steps">
+                    <div class="step-card active" data-step="1">
+                        <div class="step-num">01</div>
+                        <div class="step-info">
+                            <h3>Añadir Café Molido</h3>
+                            <p>Introduce café molido fino en el filtro.</p>
+                        </div>
+                    </div>
+                    <div class="step-card" data-step="2">
+                        <div class="step-num">02</div>
+                        <div class="step-info">
+                            <h3>Agregar Agua Caliente</h3>
+                            <p>Vierte agua hirviendo en el depósito de agua.</p>
+                        </div>
+                    </div>
+                    <div class="step-card" data-step="3">
+                        <div class="step-num">03</div>
+                        <div class="step-info">
+                            <h3>Liberar el Pistón</h3>
+                            <p>Gira para desbloquear el mecanismo de bombeo.</p>
+                        </div>
+                    </div>
+                    <div class="step-card" data-step="4">
+                        <div class="step-num">04</div>
+                        <div class="step-info">
+                            <h3>Bombear e Infundir</h3>
+                            <p>Extrae la taza con la presión manual.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="simulator-visual">
+                    <div class="sim-display">
+                        <div class="sim-icon-container">
+                            <div class="sim-icon-bg"></div>
+                            <div class="sim-icon">
+                                <i id="sim-lucide-icon" data-lucide="coffee"></i>
+                            </div>
+                        </div>
+                        <h3 class="sim-text">Molienda Fina</h3>
+                        <p class="sim-subtext">Agrega 8 gramos de café molido fino en la canasta de filtro. Asegúrate de nivelarlo y compactarlo ligeramente con la parte posterior de la cuchara incluida.</p>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: ESCENARIOS DE AVENTURA -->
+    <section class="section-padding" id="aventura">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Estilo de Vida Outdoor</span>
+                <h2 class="section-title">Lleva tu Café a <span>Nuevas Alturas</span></h2>
+                <p class="section-desc">Ya sea en la cima de una montaña o en tu escritorio de trabajo, tu café favorito nunca te dejará.</p>
+            </div>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-img-container">
+                        <img src="camping.png" alt="Preparando café espresso en una acampada junto al lago" class="use-case-img">
+                    </div>
+                    <div class="use-case-content">
+                        <h3>Aventuras de Camping</h3>
+                        <p>Despierta en medio del bosque con el aroma a espresso fresco. Sin necesidad de fogatas complejas ni electricidad, solo necesitas agua caliente en tu termo y tu Minipresso GR.</p>
+                    </div>
+                </div>
+                <div class="use-case-card">
+                    <div class="use-case-img-container">
+                        <img src="travel.png" alt="Cafetera Minipresso GR sobre un escritorio de hotel junto a una laptop" class="use-case-img">
+                    </div>
+                    <div class="use-case-content">
+                        <h3>Viajeros y Nómadas</h3>
+                        <p>Ideal para mochileros y viajeros de negocios que no quieren comprometer la calidad de su espresso diario en hoteles o aeropuertos. Ligera, duradera y ultra resistente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5: ESPECIFICACIONES TÉCNICAS -->
+    <section class="section-padding specs-section" id="especificaciones">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Ficha Técnica</span>
+                <h2 class="section-title">Precisión en <span>Cada Detalle</span></h2>
+                <p class="section-desc">Conoce los detalles de ingeniería detrás del fabricante de espresso portátil líder en el mundo.</p>
+            </div>
+            <div class="specs-grid">
+                <div class="specs-image-container">
+                    <img src="hero.png" alt="Detalle del cuerpo de Minipresso GR" class="specs-image">
+                </div>
+                <div class="specs-table">
+                    <div class="specs-row">
+                        <span class="specs-label">Dimensiones</span>
+                        <span class="specs-value">175 x 70 x 60 mm</span>
+                    </div>
+                    <div class="specs-row">
+                        <span class="specs-label">Peso Neto</span>
+                        <span class="specs-value">360 gramos</span>
+                    </div>
+                    <div class="specs-row">
+                        <span class="specs-label">Capacidad de Agua</span>
+                        <span class="specs-value">70 ml</span>
+                    </div>
+                    <div class="specs-row">
+                        <span class="specs-label">Capacidad de Café</span>
+                        <span class="specs-value">8 gramos</span>
+                    </div>
+                    <div class="specs-row">
+                        <span class="specs-label">Presión Promedio</span>
+                        <span class="specs-value">8 bares / 116 psi</span>
+                    </div>
+                    <div class="specs-row">
+                        <span class="specs-label">Material</span>
+                        <span class="specs-value">PBT libre de BPA & Acero Inoxidable</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SECCIÓN 7: PREGUNTAS FRECUENTES (FAQ) -->
+    <section class="section-padding" id="preguntas" style="border-top: 1px solid var(--border-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Soporte y Ayuda</span>
+                <h2 class="section-title">Preguntas <span>Frecuentes</span></h2>
+                <p class="section-desc">¿Tienes dudas sobre cómo funciona la Minipresso GR? Aquí respondemos las más comunes.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question-btn">
+                        ¿La Minipresso calienta el agua?
+                        <div class="faq-icon-cross"></div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            No, la Minipresso GR no calienta el agua. Debes verter agua caliente (hirviendo o de un termo) en el depósito de agua integrado antes de proceder con el bombeo de espresso.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question-btn">
+                        ¿Qué tipo de molienda de café debo usar?
+                        <div class="faq-icon-cross"></div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Se recomienda utilizar una molienda fina, similar a la usada en las cafeteras espresso tradicionales de hogar. Una molienda demasiado gruesa no creará suficiente resistencia ni crema, mientras que una molienda excesivamente fina (tipo café turco) podría obstruir la canasta del filtro.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question-btn">
+                        ¿Es difícil bombear para generar la presión?
+                        <div class="faq-icon-cross"></div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            No en absoluto. El sistema de bombeo manual está diseñado para ser cómodo. Con las dos manos se aplica una fuerza mínima. Sentirás resistencia después de los primeros bombeos mientras se acumula la presión interna de 8 bares.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question-btn">
+                        ¿Cómo se limpia el dispositivo?
+                        <div class="faq-icon-cross"></div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            La limpieza es muy sencilla. Después de su uso, retira la taza, el filtro del café molido y el adaptador de salida. Enjuágalos bajo el agua corriente del grifo o límpialos con el cepillo provisto. No es apta para lavavajillas.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="Wacaco Logo" class="footer-logo-img">
+                    <p>Llevando el espresso de calidad a los lugares más recónditos del planeta.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Compañía</h5>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Sostenibilidad</a></li>
+                        <li><a href="#">Prensa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Soporte</h5>
+                    <ul>
+                        <li><a href="#">Manuales de Uso</a></li>
+                        <li><a href="#">Garantía</a></li>
+                        <li><a href="#">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h5>Social</h5>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">YouTube</a></li>
+                        <li><a href="#">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Wacaco Inc. Todos los derechos reservados. Creado para demostración.</p>
+                <p>Hecho con ❤️ para amantes del café.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
